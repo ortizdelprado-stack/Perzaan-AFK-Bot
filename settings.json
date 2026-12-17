@@ -8,7 +8,7 @@
   "server": {
     "ip": "server3141.aternos.me",
     "port": 12394,
-    "version": "26.3"
+    "version": "26.2"
   },
   "position": {
     "enabled": true,
